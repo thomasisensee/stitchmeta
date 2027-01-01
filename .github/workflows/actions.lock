@@ -13,7 +13,7 @@ workflows:
         - 'actions/setup-python@v7.1.0'
         - 'actions/upload-artifact@v7.0.2'
         - 'astral-sh/setup-uv@v10.3.3'
-        - 'softprops/action-gh-release@v3.0.5'
+        - 'softprops/action-gh-release@v3.1.1'
     '.github/workflows/verify_lockfile.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/gh-actions-lock@verify/v0.5.1'
@@ -60,8 +60,8 @@ dependencies:
         commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
         owner_id: 9919
         repo_id: 1217640442
-    'softprops/action-gh-release@v3.0.5':
-        ref: 'v3.0.5'
-        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
+    'softprops/action-gh-release@v3.1.1':
+        ref: 'v3.1.1'
+        commit: 'sha1-4b16ca36ffa01f3b44351ceb81325d21f48602d5'
         owner_id: 2242
         repo_id: 204253808
